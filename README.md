@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/banner-night.svg">
+  <img src=".github/banner-day.svg" width="100%" alt="OMR Utility. Printed lists into clean, editable tables.">
+</picture>
+
 # OMR Utility
 
 **Turn stacks of printed contact or guest lists into one clean, editable, sortable list.**
